@@ -22,7 +22,7 @@ manifest:
     # https://github.com/zmkfirmware/zmk
     - name: zmk
       remote: zmkfirmware
-      revision: abb64ba316c29caddc49727ca2cac2f0ed5970c7 # v0.3-branch (2026-11-08)
+      revision: acfd8e5ea76cf23ad1c9b6b99848f97a95224257 # v0.3-branch (2026-12-05)
       import: app/west.yml
 
     # # https://github.com/inorichi/zmk-pmw3610-driver
@@ -76,19 +76,19 @@ manifest:
     # https://github.com/kot149/zmk-mouse-gesture
     - name: zmk-mouse-gesture
       remote: kot149
-      revision: 5d80b4489fe6f22d6677984d72d445b5190ef36f # v2 (2026-11-03)
+      revision: 43713899bb877937aedec12ed9c7d194f919b732 # v2 (2026-12-05)
       path: modules/zmk-mouse-gesture
 
     # https://github.com/kot149/zmk-layout-shift
     - name: zmk-layout-shift
       remote: kot149
-      revision: c242c13c9c5a6100b3980b8c725c734c368670de # v2 (2026-11-03)
+      revision: f9ea0302d2796b4dd2f8932cf8f2979bb2d8a558 # v2 (2026-12-05)
       path: modules/zmk-layout-shift
 
     # https://github.com/kot149/zmk-scroll-snap
     - name: zmk-scroll-snap
       remote: kot149
-      revision: 2feeb988f5b5a3c2b5e09ba6472e86e6902463a2 # v1 (2026-11-03)
+      revision: 6b2dccaab2d5b99ca8b79300b9a792fefb01c42d # v1 (2026-12-05)
       path: modules/zmk-scroll-snap
 
     # https://github.com/te9no/zmk-feature-blueboot
