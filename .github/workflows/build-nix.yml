@@ -10,7 +10,7 @@ jobs:
   build:
     permissions:
       contents: read
-    uses: urob/zmk-actions/.github/workflows/build-user-config.yml@be8441abe83c2fe48c6f9f26d664845e93172fa4 # v9.1.1
+    uses: urob/zmk-actions/.github/workflows/build-user-config.yml@e89b7f5bd1226bc6cf9d20c12e649dc44b0a24a2 # v12.2.0
     with:
       # Optionally choose the toolchain to use: Zephyr SDK (default) or GNU Arm
       # Embedded ('gnuarmemb'). The latter results in slightly faster builds.
