@@ -40,7 +40,7 @@ manifest:
     # https://github.com/badjeff/zmk-input-processor-report-rate-limit
     - name: zmk-input-processor-report-rate-limit
       remote: badjeff
-      revision: f43f37aae7aaa7bf0ec4d432683b873a7e3a8efa # v0.3-branch (2026-11-08)
+      revision: f43f37aae7aaa7bf0ec4d432683b873a7e3a8efa # pin-west-ignore
       path: modules/zmk-input-processor-report-rate-limit
 
     # https://github.com/ssbb/zmk-listeners
