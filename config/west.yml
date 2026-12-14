@@ -82,13 +82,13 @@ manifest:
     # https://github.com/kot149/zmk-layout-shift
     - name: zmk-layout-shift
       remote: kot149
-      revision: f9ea0302d2796b4dd2f8932cf8f2979bb2d8a558 # v2 (2026-12-05)
+      revision: 48cf0ab8d322c2d04b3a1bd47431f0eeb7f4e0c9 # v2 (2026-12-14)
       path: modules/zmk-layout-shift
 
     # https://github.com/kot149/zmk-scroll-snap
     - name: zmk-scroll-snap
       remote: kot149
-      revision: 6b2dccaab2d5b99ca8b79300b9a792fefb01c42d # v1 (2026-12-05)
+      revision: c5c26e372dd62a45e2701b793a9123d758e93b9e # v1 (2026-12-14)
       path: modules/zmk-scroll-snap
 
     # https://github.com/te9no/zmk-feature-blueboot
