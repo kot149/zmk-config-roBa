@@ -76,7 +76,7 @@ manifest:
     # https://github.com/kot149/zmk-mouse-gesture
     - name: zmk-mouse-gesture
       remote: kot149
-      revision: 43713899bb877937aedec12ed9c7d194f919b732 # v2 (2026-12-05)
+      revision: 6d856f27b40872c5d571553f5feb57a81d545535 # v2 (2026-12-28)
       path: modules/zmk-mouse-gesture
 
     # https://github.com/kot149/zmk-layout-shift
