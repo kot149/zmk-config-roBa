@@ -603,15 +603,6 @@
             bindings = <&kp LG(X) &kp U &kp S>;
         };
 
-        /omit-if-no-ref/
-
-        screensot_save: screensot_save {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LS(F11)>;
-            label = "SCREENSOT_SAVE";
-        };
-
         mkp_with_mod: mkp_with_mod {
             compatible = "zmk,behavior-macro-two-param";
             #binding-cells = <2>;
@@ -623,17 +614,6 @@
                 <&macro_param_2to1 &mkp MACRO_PLACEHOLDER &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
 
             label = "MKP_WITH_MOD";
-        };
-
-        /omit-if-no-ref/
-
-        screenshot_copy: screenshot_copy {
-            compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp LA(PRINTSCREEN)>, <&kp LA(PRINTSCREEN)>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_LALT)>;
-            keep-mods = <(MOD_LALT)>;
         };
 
         /omit-if-no-ref/
@@ -879,10 +859,10 @@
             display-name = "Navigations";
 
             bindings = <
-&alt_tab              &kp LC(LG(LEFT))        &kp LG(TAB)       &kp LG(LC(RIGHT))        &trans                                                             &trans       &kp LC(W)                 &kp LS(LC(T))              &kp LC(T)          &alt_tab
-&ctrl_tab             &kp LG(LS(LEFT_ARROW))  &kp LG(UP_ARROW)  &kp LG(LS(RIGHT_ARROW))  &trans            &trans               &kp C_VOLUME_UP             &trans      &kp_exit_AML LC(PAGE_UP)  &kp_exit_AML LA(UP_ARROW)  &kp LC(PAGE_DOWN)  &ctrl_tab
-&kp LA(LC(LG(DOWN)))  &kp LG(LEFT_ARROW)      &kp LG(DOWN)      &kp LG(RIGHT_ARROW)      &screenshot_copy  &screensot_save      &kp_exit_AML C_VOLUME_DOWN  &kp C_MUTE  &kp LA(LEFT)              &kp LA(DOWN)               &kp LA(RIGHT)      &trans
-&trans                &trans                  &trans            &trans                   &trans            &trans               &kp DELETE                  &trans                                                                              &trans
+&alt_tab              &kp LC(LG(LEFT))        &kp LG(TAB)       &kp LG(LC(RIGHT))        &kp LS(PRINTSCREEN)                                      &trans      &kp LC(W)                 &kp LS(LC(T))              &kp LC(T)          &alt_tab
+&ctrl_tab             &kp LG(LS(LEFT_ARROW))  &kp LG(UP_ARROW)  &kp LG(LS(RIGHT_ARROW))  &kp PRINTSCREEN      &trans  &kp C_VOLUME_UP             &trans      &kp_exit_AML LC(PAGE_UP)  &kp_exit_AML LA(UP_ARROW)  &kp LC(PAGE_DOWN)  &ctrl_tab
+&kp LA(LC(LG(DOWN)))  &kp LG(LEFT_ARROW)      &kp LG(DOWN)      &kp LG(RIGHT_ARROW)      &kp LA(PRINTSCREEN)  &none   &kp_exit_AML C_VOLUME_DOWN  &kp C_MUTE  &kp LA(LEFT)              &kp LA(DOWN)               &kp LA(RIGHT)      &trans
+&trans                &trans                  &trans            &trans                   &trans               &trans  &kp DELETE                  &trans                                                                              &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;

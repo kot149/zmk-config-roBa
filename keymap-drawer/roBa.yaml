@@ -137,8 +137,8 @@ layers:
   - Ctrl+Win+←
   - Win+Tab
   - Win+Ctrl+→
+  - Shift+PrtSc
   - {t: ▽, type: trans}
-  - '&tran'
   - Ctrl+W
   - Shift+Ctrl+T
   - Ctrl+T
@@ -147,7 +147,7 @@ layers:
   - Win+Shift+←
   - Win+↑
   - Win+Shift+→
-  - {t: ▽, type: trans}
+  - PrtSc
   - {t: ▽, type: trans}
   - Vol+
   - {t: ▽, type: trans}
@@ -159,8 +159,8 @@ layers:
   - Win+←
   - Win+↓
   - Win+→
-  - {t: Alt+PrtSc, s: Alt+PrtSc}
-  - Scrennshot
+  - Alt+PrtSc
+  - ''
   - Vol-
   - Mute
   - Alt+←

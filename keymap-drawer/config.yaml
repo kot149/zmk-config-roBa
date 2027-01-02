@@ -171,8 +171,6 @@ parse_config:
     "&reset_bootloader": {t: Reset, h: Bootloader}
     "&td_bt_clear": {t: "---", h: BT CLR}
     "&td_bt_clear_all": {t: "---", h: BT CLR ALL}
-    # screenshot
-    "&screensot_save": "Scrennshot"
     # toggle layout shift
     "&tog_ls_ctrl_cmd": "Toggle Ctrl/Cmd"
     "&tog_ls_jis": "Toggle JIS"
